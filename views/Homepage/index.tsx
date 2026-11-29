@@ -15,7 +15,7 @@ export const HomepageView = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#0200F7]">
+    <div className="min-h-screen bg-color-arnecke-white">
       <div className="relative flex items-center justify-center h-screen overflow-hidden">
         {!videoStarted && (
           <img
@@ -27,11 +27,11 @@ export const HomepageView = () => {
         <video
           ref={videoRef}
           onPlay={() => setVideoStarted(true)}
-          className={`w-[400px] h-[400px] pointer-events-none mix-blend-screen transition-opacity duration-500 ${
+          className={`w-[400px] h-[400px] pointer-events-none mix-blend-exclusion transition-opacity duration-500 ${
             videoStarted ? "opacity-100" : "opacity-0"
           }`}
           style={{
-            filter: "brightness(0.95) contrast(1.1)",
+            filter: "brightness(0.95) contrast(2.1)",
             backgroundColor: "transparent",
           }}
           loop

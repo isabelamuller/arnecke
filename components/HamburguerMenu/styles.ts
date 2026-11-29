@@ -42,15 +42,15 @@ export const loadHamburguerMenuStyles = (theme: "blue" | "white" | "red") => {
 
   const foregroundColor = isDarkTheme
     ? ("text-color-arnecke-white" as any)
-    : ("text-color-arnecke-blue" as any);
+    : ("text-color-arnecke-black" as any);
 
   const borderColor = isDarkTheme
     ? ("border-white/20" as any)
-    : ("border-[#0200F7]/20" as any);
+    : ("border-black/20" as any);
 
   const lineColor = isDarkTheme
     ? ("bg-color-arnecke-white" as any)
-    : ("bg-color-arnecke-blue" as any);
+    : ("bg-color-arnecke-black" as any);
 
   return {
     headerTriggerWrapper: classnames(

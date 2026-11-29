@@ -27,7 +27,7 @@ export const loadHeaderStyles = () => ({
     const textColor =
       theme === "blue" || theme === "red"
         ? ("text-color-arnecke-white" as any)
-        : ("text-color-arnecke-blue" as any);
+        : ("text-color-arnecke-black" as any);
 
     return classnames(
       position("fixed"),

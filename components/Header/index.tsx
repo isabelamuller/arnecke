@@ -29,7 +29,7 @@ export const Header = ({ theme }: IThemeProps) => {
             />
           ) : (
             <Image
-              src="/images/logo-azul.png"
+              src="/images/logo-preto.png"
               alt="Arnecke logo"
               width={86}
               height={40}

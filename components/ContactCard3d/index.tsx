@@ -133,13 +133,6 @@ export const ContactCard3D = () => {
             }}
           >
             <div className={styles.backWrapper}>
-              <Image
-                src="/images/assinatura-contato.PNG"
-                alt="Arnecke assinatura"
-                fill
-                sizes="(max-width: 640px) 100vw, 580px"
-                className={styles.bgImage}
-              />
               <div className={styles.linksWrapper}>
                 <div className={styles.links}>
                   <a

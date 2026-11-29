@@ -7,6 +7,7 @@ import classnames, {
   gap,
   height,
   inset,
+  invert,
   justifyContent,
   letterSpacing,
   margin,
@@ -34,11 +35,11 @@ export const loadFooterStyles = (theme: "blue" | "white" | "red") => {
 
   const foregroundColor = isDarkTheme
     ? ("text-color-arnecke-white" as any)
-    : ("text-color-arnecke-blue" as any);
+    : ("text-color-arnecke-black" as any);
 
   const dividerColor = isDarkTheme
     ? ("bg-white/20" as any)
-    : ("bg-[#0200F7]/15" as any);
+    : ("bg-color-arnecke-black" as any);
 
   return {
     wrapper: classnames(
@@ -95,6 +96,7 @@ export const loadFooterStyles = (theme: "blue" | "white" | "red") => {
       width("w-full"),
       display("flex"),
       justifyContent("justify-center"),
+      invert("invert"),
     ),
 
     divider: classnames(width("w-full"), height("h-px"), dividerColor),
