@@ -5,6 +5,7 @@ import { BalancedMasonryGrid, Frame } from "@masonry-grid/react";
 import { GAP, TILE_WIDTH } from "../constants";
 import { TMeasuredImage } from "../types";
 import { IPageItem } from "@/views/Page/types";
+import { ImageCreditTooltip } from "@/views/Page/ImageCreditTooltip";
 
 type TMasonryPanelProps = {
   images: TMeasuredImage[];
@@ -59,7 +60,10 @@ export const MasonryPanel = memo(function MasonryPanel({
             width={image.width}
             height={image.height}
           >
-            <div className="group relative z-0 block h-full w-full overflow-visible">
+            <ImageCreditTooltip
+              title={image.title}
+              className="group relative z-0 block h-full w-full overflow-visible"
+            >
               <img
                 src={image.src}
                 alt={image.title}
@@ -68,7 +72,7 @@ export const MasonryPanel = memo(function MasonryPanel({
                 decoding="async"
                 className="block h-full w-full select-none object-contain md:transition-transform md:duration-300 md:ease-out md:group-hover:scale-[1.06]"
               />
-            </div>
+            </ImageCreditTooltip>
           </Frame>
         ))}
       </BalancedMasonryGrid>

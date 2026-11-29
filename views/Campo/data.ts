@@ -273,6 +273,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
         src: "/images/context/Foto_ Samuel Boote, 1880.PNG",
       },
     ],
+    title: "Samuel Boote, 1880",
   },
   {
     images: [

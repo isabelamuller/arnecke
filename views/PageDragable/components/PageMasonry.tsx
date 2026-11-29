@@ -7,6 +7,7 @@ import { PageTitleSetter } from "@/components/PageTitleProvider";
 import { getImages } from "../utils";
 import { IPageDraggableProps } from "../types";
 import { PageLoading } from "./PageLoading";
+import { ImageCreditTooltip } from "@/views/Page/ImageCreditTooltip";
 
 const INITIAL_REPEAT_COUNT = 4;
 const REPEATS_PER_LOAD = 2;
@@ -140,14 +141,19 @@ export const PageMasonry = ({ title, items }: IPageDraggableProps) => {
               key={`${image.src}-${image.slug || index}-${image.repeatIndex}`}
               className="mb-3 break-inside-avoid"
             >
-              <img
-                src={image.src}
-                alt={image.title || ""}
-                draggable={false}
-                loading={index < imagesToWait ? "eager" : "lazy"}
-                decoding="async"
-                className="block h-auto w-full select-none object-contain"
-              />
+              <ImageCreditTooltip
+                title={image.title}
+                className="block w-full"
+              >
+                <img
+                  src={image.src}
+                  alt={image.title || ""}
+                  draggable={false}
+                  loading={index < imagesToWait ? "eager" : "lazy"}
+                  decoding="async"
+                  className="block h-auto w-full select-none object-contain"
+                />
+              </ImageCreditTooltip>
             </figure>
           ))}
         </div>

@@ -8,6 +8,7 @@ import { IModalContentProps } from "./types";
 import { loadModalContentStyles } from "./styles";
 import { Parser } from "html-to-react";
 import { useTranslation } from "@/i18n/useTranslation";
+import { ImageCreditTooltip } from "@/views/Page/ImageCreditTooltip";
 
 export const ModalContent = ({ selectedItem }: IModalContentProps) => {
   const styles = loadModalContentStyles();
@@ -77,14 +78,17 @@ export const ModalContent = ({ selectedItem }: IModalContentProps) => {
               <span className="absolute inset-0 opacity-50 text-[10px]">
                 {t("ModalContent.clickToZoom")}
               </span>
-              <div className={styles.imageFrame}>
+              <ImageCreditTooltip
+                title={selectedItem.title}
+                className={styles.imageFrame}
+              >
                 <img
                   key={selectedImage.src}
                   src={selectedImage.src}
                   alt=""
                   className={styles.image}
                 />
-              </div>
+              </ImageCreditTooltip>
             </button>
             {hasMultipleImages && (
               <div className={styles.buttons}>
