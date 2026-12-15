@@ -8,6 +8,7 @@ export type ResearchArticleModule = {
 
 export type IResearchArticle = {
   slug: string;
+  eyebrow?: string;
   title: string;
   description: string;
   year: string;
