@@ -37,6 +37,10 @@ export const HomepageView = () => {
           preload="auto"
         >
           <source
+            src="/images/arnecke-logo-moving-png.mov"
+            type='video/quicktime; codecs="hvc1"'
+          />
+          <source
             src="/images/logo-moving-experimental-h264.mp4"
             type="video/mp4"
           />
