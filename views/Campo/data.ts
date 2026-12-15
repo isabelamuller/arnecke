@@ -12,7 +12,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Arquivo Francisco Ayerza (1891).png",
+        src: "/images/context/Arquivo Francisco Ayerza (1891).webp",
       },
     ],
     credit: "Arquivo Francisco Ayerza (1891)",
@@ -20,7 +20,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Arquivo Francisco Ayerza (1895)(1).png",
+        src: "/images/context/Arquivo Francisco Ayerza (1895)(1).webp",
       },
     ],
     credit: "Arquivo Francisco Ayerza (1895)",
@@ -36,7 +36,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Artur Schwantes Koch. 2026\u2028@artschwtss(1).jpg",
+        src: "/images/context/Artur Schwantes Koch. 2026\u2028@artschwtss(1).webp",
       },
     ],
     credit: "Artur Schwantes Koch. 2026 @artschwtss",
@@ -44,7 +44,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Artur Schwantes Koch. 2026\u2028@artschwtss.jpg",
+        src: "/images/context/Artur Schwantes Koch. 2026\u2028@artschwtss.webp",
       },
     ],
     credit: "Artur Schwantes Koch. 2026 @artschwtss",
@@ -52,7 +52,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Coleccio\u0301n MJhDZ, 1930.(@archivovisualargentino).PNG",
+        src: "/images/context/Coleccio\u0301n MJhDZ, 1930.(@archivovisualargentino).webp",
       },
     ],
     credit: "Colección MJhDZ, 1930.(@archivovisualargentino)",
@@ -60,7 +60,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Fonte_ Archivo Museo Mitre.png",
+        src: "/images/context/Fonte_ Archivo Museo Mitre.webp",
       },
     ],
     credit: "Archivo Museo Mitre",
@@ -68,7 +68,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Fonte_ Coleccio\u0301n Fila Ayerza @archivovisualargentino.PNG",
+        src: "/images/context/Fonte_ Coleccio\u0301n Fila Ayerza @archivovisualargentino.webp",
       },
     ],
     credit: "Colección familia Ayerza. 1885. @archivovisualargentino",
@@ -76,7 +76,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Fonte_ Coleccio\u0301n familia Ayerza. 1885. \u2028@archivovisualargentino.PNG",
+        src: "/images/context/Fonte_ Coleccio\u0301n familia Ayerza. 1885. \u2028@archivovisualargentino.webp",
       },
     ],
     credit: "Colección familia Ayerza. 1885. @archivovisualargentino",
@@ -84,7 +84,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Fonte_ Jose\u0301 Carlos Depetris y Pedro Vigne. Rosotros de la tierra. Iconografia indigena de La pampa, 1870-1950..PNG",
+        src: "/images/context/Fonte_ Jose\u0301 Carlos Depetris y Pedro Vigne. Rosotros de la tierra. Iconografia indigena de La pampa, 1870-1950..webp",
       },
     ],
     credit:
@@ -93,7 +93,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Fonte_ Museo nacional Ferroviario (ARG). 1906.PNG",
+        src: "/images/context/Fonte_ Museo nacional Ferroviario (ARG). 1906.webp",
       },
     ],
     credit: "Museo nacional Ferroviario (ARG). 1906",
@@ -101,7 +101,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Foto_ Samuel Boote, 1880.PNG",
+        src: "/images/context/Foto_ Samuel Boote, 1880.webp",
       },
     ],
     credit: "Samuel Boote, 1880",
@@ -109,7 +109,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Foto_ Tadeu Vilani\u2028@tadeuvilani.PNG",
+        src: "/images/context/Foto_ Tadeu Vilani\u2028@tadeuvilani.webp",
       },
     ],
     credit: "Tadeu Vilani @tadeuvilani",
@@ -117,7 +117,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Guto Oliveira (@gutophoto).png",
+        src: "/images/context/Guto Oliveira (@gutophoto).webp",
       },
     ],
     credit: "Guto Oliveira (@gutophoto)",
@@ -133,7 +133,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Lorenzo Beust. 2023\u2028@lorenzobeust(2).png",
+        src: "/images/context/Lorenzo Beust. 2023\u2028@lorenzobeust(2).webp",
       },
     ],
     credit: "Lorenzo Beust. 2023 @lorenzobeust",
@@ -141,7 +141,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Lorenzo Beust. 2023\u2028@lorenzobeust.png",
+        src: "/images/context/Lorenzo Beust. 2023\u2028@lorenzobeust.webp",
       },
     ],
     credit: "Lorenzo Beust. 2023 @lorenzobeust",
@@ -165,7 +165,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Mapa del Estuario del Ri\u0301o de la Plata y sus afluentes navegables (1920).jpg",
+        src: "/images/context/Mapa del Estuario del Ri\u0301o de la Plata y sus afluentes navegables (1920).webp",
       },
     ],
     credit:
@@ -182,7 +182,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Tadeu Vilani 2025\u2028@tadeuvilani.PNG",
+        src: "/images/context/Tadeu Vilani 2025\u2028@tadeuvilani.webp",
       },
     ],
     credit: "Tadeu Vilani 2025 @tadeuvilani",
@@ -206,7 +206,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/teste.PNG",
+        src: "/images/context/teste.webp",
       },
     ],
     credit: "Museo nacional Ferroviario (ARG). 1906",
