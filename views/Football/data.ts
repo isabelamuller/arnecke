@@ -155,7 +155,7 @@ export const FOOTBALL_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/football/Ine\u0301s Luci\u0301a Vergonttini @racinganalogico.PNG",
+        src: "/images/football/Ines Lucia Vergonttini @racinganalogico.PNG",
       },
     ],
     credit: "Inés Lucía Vergonttini @racinganalogico",

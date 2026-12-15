@@ -4,7 +4,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Archivo General de la Nacio\u0301n (ARG). 1920.jpg",
+        src: "/images/context/Archivo General de la Nacion (ARG). 1920.jpg",
         width: 1107,
         height: 1400,
       },
@@ -44,7 +44,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Artur Schwantes Koch. 2026\u2028@artschwtss(1).webp",
+        src: "/images/context/Artur Schwantes Koch. 2026 @artschwtss(1).webp",
         width: 1089,
         height: 1600,
       },
@@ -54,7 +54,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Artur Schwantes Koch. 2026\u2028@artschwtss.webp",
+        src: "/images/context/Artur Schwantes Koch. 2026 @artschwtss.webp",
         width: 1600,
         height: 1075,
       },
@@ -64,7 +64,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Coleccio\u0301n MJhDZ, 1930.(@archivovisualargentino).webp",
+        src: "/images/context/Coleccion MJhDZ, 1930.(@archivovisualargentino).webp",
         width: 1170,
         height: 941,
       },
@@ -84,7 +84,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Fonte_ Coleccio\u0301n Fila Ayerza @archivovisualargentino.webp",
+        src: "/images/context/Fonte_ Coleccion Fila Ayerza @archivovisualargentino.webp",
         width: 1170,
         height: 1064,
       },
@@ -94,7 +94,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Fonte_ Coleccio\u0301n familia Ayerza. 1885. \u2028@archivovisualargentino.webp",
+        src: "/images/context/Fonte_ Coleccion familia Ayerza. 1885. @archivovisualargentino.webp",
         width: 1170,
         height: 1380,
       },
@@ -104,7 +104,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Fonte_ Jose\u0301 Carlos Depetris y Pedro Vigne. Rosotros de la tierra. Iconografia indigena de La pampa, 1870-1950..webp",
+        src: "/images/context/Fonte_ Jose Carlos Depetris y Pedro Vigne. Rosotros de la tierra. Iconografia indigena de La pampa, 1870-1950..webp",
         width: 1170,
         height: 1485,
       },
@@ -135,7 +135,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Foto_ Tadeu Vilani\u2028@tadeuvilani.webp",
+        src: "/images/context/Foto_ Tadeu Vilani @tadeuvilani.webp",
         width: 1170,
         height: 769,
       },
@@ -155,7 +155,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Lorenzo Beust. 2023\u2028@lorenzobeust(1).png",
+        src: "/images/context/Lorenzo Beust. 2023 @lorenzobeust(1).png",
         width: 900,
         height: 1350,
       },
@@ -165,7 +165,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Lorenzo Beust. 2023\u2028@lorenzobeust(2).webp",
+        src: "/images/context/Lorenzo Beust. 2023 @lorenzobeust(2).webp",
         width: 1500,
         height: 1000,
       },
@@ -175,7 +175,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Lorenzo Beust. 2023\u2028@lorenzobeust.webp",
+        src: "/images/context/Lorenzo Beust. 2023 @lorenzobeust.webp",
         width: 600,
         height: 900,
       },
@@ -205,7 +205,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Mapa del Estuario del Ri\u0301o de la Plata y sus afluentes navegables (1920).webp",
+        src: "/images/context/Mapa del Estuario del Rio de la Plata y sus afluentes navegables (1920).webp",
         width: 842,
         height: 1600,
       },
@@ -216,7 +216,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Tadeu Vilani 2025\u2028@tadeuvilani(1).PNG",
+        src: "/images/context/Tadeu Vilani 2025 @tadeuvilani(1).PNG",
         width: 1170,
         height: 773,
       },
@@ -226,7 +226,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Tadeu Vilani 2025\u2028@tadeuvilani.webp",
+        src: "/images/context/Tadeu Vilani 2025 @tadeuvilani.webp",
         width: 1170,
         height: 768,
       },
@@ -236,7 +236,7 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/Tadeu Vilani\u2028@tadeuvilani.jpg",
+        src: "/images/context/Tadeu Vilani @tadeuvilani.jpg",
         width: 1170,
         height: 769,
       },
