@@ -10,6 +10,8 @@ export interface IPageItem {
   ref?: string;
   images?: {
     src: string;
+    width?: number;
+    height?: number;
   }[];
   description?: string;
   year?: string;

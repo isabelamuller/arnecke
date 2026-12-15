@@ -11,6 +11,7 @@ import { ImageCreditTooltip } from "@/views/Page/ImageCreditTooltip";
 
 const INITIAL_REPEAT_COUNT = 2;
 const REPEATS_PER_LOAD = 1;
+const INITIAL_VISIBLE_ROWS = 3;
 
 function preloadImage(src: string) {
   return new Promise<void>((resolve) => {
@@ -33,7 +34,10 @@ export const PageMasonry = ({ title, items }: IPageDraggableProps) => {
   const loadMoreTriggerRef = useRef<HTMLDivElement | null>(null);
   const isAddingMoreRef = useRef(false);
 
-  const imagesToWait = Math.min(sourceImages.length, 6);
+  const imagesToWait = Math.min(
+    sourceImages.length,
+    columnCount * INITIAL_VISIBLE_ROWS,
+  );
 
   const repeatedImages = useMemo(() => {
     if (!sourceImages.length) {
@@ -66,9 +70,16 @@ export const PageMasonry = ({ title, items }: IPageDraggableProps) => {
           index: number;
         }>,
     );
-
+    const columnHeights = Array.from({ length: columnCount }, () => 0);
     repeatedImages.forEach((image, index) => {
-      columns[index % columnCount].push({ image, index });
+      const shortestColumnIndex = columnHeights.indexOf(
+        Math.min(...columnHeights),
+      );
+      const aspectRatio =
+        image.width && image.height ? image.height / image.width : 1;
+
+      columns[shortestColumnIndex].push({ image, index });
+      columnHeights[shortestColumnIndex] += aspectRatio + 0.02;
     });
 
     return columns;
@@ -145,7 +156,7 @@ export const PageMasonry = ({ title, items }: IPageDraggableProps) => {
       },
       {
         root: null,
-        rootMargin: "1200px 0px",
+        rootMargin: "2400px 0px",
         threshold: 0,
       },
     );
@@ -182,9 +193,11 @@ export const PageMasonry = ({ title, items }: IPageDraggableProps) => {
                   >
                     <img
                       src={image.src}
+                      width={image.width}
+                      height={image.height}
                       alt={image.title || ""}
                       draggable={false}
-                      loading={index < imagesToWait ? "eager" : "lazy"}
+                      loading="eager"
                       decoding="async"
                       className="block h-auto w-full select-none object-contain"
                     />
