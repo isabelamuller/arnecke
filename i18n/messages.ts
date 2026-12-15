@@ -158,6 +158,11 @@ export const messages = {
           description:
             "A study of numbers, function, typography and behaviour in football",
         },
+        "circle-experimental": {
+          title: "CIRCLE EXPERIMENTAL 26/2",
+          description:
+            "A study of gaucho dress, its cultural codes and the relationship between the values of rural men and football terrace culture. The text explores how identities are constructed, represented and marginalised.",
+        },
       },
     },
     Football: {
@@ -242,6 +247,11 @@ export const messages = {
           title: "Circle Numbers",
           description:
             "Una investigación sobre números, función, tipografía y comportamiento en el fútbol",
+        },
+        "circle-experimental": {
+          title: "CIRCLE EXPERIMENTAL 26/2",
+          description:
+            "Una investigación sobre la indumentaria gaucha, sus códigos culturales y la relación entre los valores del hombre de campo y la cultura de grada. El texto explora cómo se construyen, representan y marginan las identidades.",
         },
       },
     },
