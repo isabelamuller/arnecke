@@ -56,4 +56,37 @@ export const EXPLORE_ITEMS: IPageItem[] = [
     ],
     description: `Camisa Social, pensada para uso fino e casual. Alusões as camisas de futebol em versões mangas longas, conectadas a uma peça essencial para o guarda roupa. Tecido na cor branca em algodão egípcio 400 fios.`,
   },
+  {
+    slug: "scarf-hood-experimental",
+    ref: "AEJ0001",
+    year: "2026",
+    title: "SCARF HOOD JACKET",
+    collection: {
+      title: "Circle Experimental",
+    },
+    images: [
+      {
+        src: "/images/explore/jacket-front-2.png",
+      },
+      {
+        src: "/images/explore/jacket-back-2.png",
+      },
+    ],
+    description: `Jaqueta estilo anorak em poliamida 100%, na cor preta, proveniente de deadstock de maisons francesas. Tecido de 215 g/m2. Mangas raglan, capuz com abertura frontal oval e ajuste em lenço. Fechamento por zíper protegido por pala com três botões. Quatro bolsos: dois embutidos no peito e dois aplicados com abas curvas. Recortes curvos na frente e nas costas. Logo Circle aplicado em zigue-zague na manga esquerda e no centro das costas. Barra com cordão e reguladores laterais. Pespontos duplos e em zigue-zague.`,
+  },
+  {
+    slug: "honey-comb-experimental",
+    ref: "AES0001",
+    year: "2026",
+    title: "HONEYCOMB SHORT",
+    collection: {
+      title: "Circle Experimental",
+    },
+    images: [
+      {
+        src: "/images/explore/bermuda.png",
+      },
+    ],
+    description: `Bermuda estilo bombacha em tecido italiano 100% algodão, na cor cinza, com construção leve de 150 g/m2. Bolsos Arnecke com acabamento em favos. Duas pregas frontais por perna, posicionadas nas laterais interna e externa. Cós alto com elástico e passadores. Etiqueta em couro com logo Circle.`,
+  },
 ];

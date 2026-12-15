@@ -142,7 +142,7 @@ export const PageMasonry = ({ title, items }: IPageDraggableProps) => {
               className="mb-3 break-inside-avoid"
             >
               <ImageCreditTooltip
-                title={image.title}
+                credit={image.credit}
                 className="block w-full"
               >
                 <img

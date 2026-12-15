@@ -49,4 +49,20 @@ export const COMMUNITY_IMAGES: IPageItem[] = [
     ],
     link: "https://www.instagram.com/p/DNS5aJVggwC/?img_index=1",
   },
+  {
+    images: [
+      {
+        src: "/images/community/arnecke-13.jpg",
+      },
+    ],
+    link: "https://www.instagram.com/p/DcwuX58FKzl/?img_index=1",
+  },
+  {
+    images: [
+      {
+        src: "/images/community/arnecke-14.jpg",
+      },
+    ],
+    link: "https://www.instagram.com/p/Dc15EESDr-Q/?img_index=1",
+  },
 ];

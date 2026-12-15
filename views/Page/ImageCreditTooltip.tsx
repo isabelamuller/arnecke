@@ -3,13 +3,13 @@
 import { PointerEvent as ReactPointerEvent, ReactNode, useState } from "react";
 
 type TImageCreditTooltipProps = {
-  title?: string;
+  credit?: string;
   className?: string;
   children: ReactNode;
 };
 
 export const ImageCreditTooltip = ({
-  title,
+  credit,
   className,
   children,
 }: TImageCreditTooltipProps) => {
@@ -27,7 +27,7 @@ export const ImageCreditTooltip = ({
     >
       <div className="relative w-full">
         {children}
-        {!!title && (
+        {!!credit && (
           <div
             aria-hidden={!isOpen}
             className={[
@@ -40,18 +40,17 @@ export const ImageCreditTooltip = ({
             ].join(" ")}
           >
             <div className="relative w-full max-w-sm bg-white/65 px-5 py-5 text-left shadow-[0_8px_32px_rgba(0,0,0,0.08)] backdrop-blur-md sm:px-7 sm:py-6">
-              <p className="max-h-[min(45vh,16rem)] overflow-y-auto whitespace-pre-wrap break-words font-denton text-base leading-snug tracking-[-0.02em] sm:text-lg">
-                {title}
+              <p className="max-h-[min(45vh,16rem)] overflow-y-auto whitespace-pre-wrap break-words font-helvetica text-base leading-snug tracking-[-0.02em] md:text-sm">
+                {credit}
               </p>
             </div>
           </div>
         )}
       </div>
-      {!!title && (
+      {!!credit && (
         <div className="absolute right-1 top-1 z-[1000]">
           <button
             type="button"
-            aria-label={isOpen ? "Fechar créditos" : "Mostrar créditos"}
             aria-expanded={isOpen}
             onPointerDown={stopInteraction}
             onClick={(event) => {

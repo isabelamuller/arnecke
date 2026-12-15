@@ -170,5 +170,6 @@ export const loadContactCardStyles = () => ({
     "font-systemia" as any,
     "text-[8px]" as any,
     "tracking-[0.22em]" as any,
+    "text-color-arnecke-black" as any,
   ),
 });

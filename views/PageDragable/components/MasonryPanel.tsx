@@ -61,7 +61,7 @@ export const MasonryPanel = memo(function MasonryPanel({
             height={image.height}
           >
             <ImageCreditTooltip
-              title={image.title}
+              credit={image.credit}
               className="group relative z-0 block h-full w-full overflow-visible"
             >
               <img

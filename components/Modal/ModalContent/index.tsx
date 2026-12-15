@@ -79,7 +79,7 @@ export const ModalContent = ({ selectedItem }: IModalContentProps) => {
                 {t("ModalContent.clickToZoom")}
               </span>
               <ImageCreditTooltip
-                title={selectedItem.title}
+                credit={selectedItem.credit}
                 className={styles.imageFrame}
               >
                 <img
@@ -152,7 +152,9 @@ export const ModalContent = ({ selectedItem }: IModalContentProps) => {
               {Parser().parse(selectedItem.description)}
             </div>
           </div>
-          {(!!selectedItem.collection || !!selectedItem.year) && (
+          {(!!selectedItem.collection ||
+            !!selectedItem.ref ||
+            !!selectedItem.year) && (
             <div className="flex justify-between text-[10px] uppercase tracking-[0.18em] pt-4 mt-auto border-t border-black/20">
               {!!selectedItem.collection && (
                 <div>
@@ -171,6 +173,16 @@ export const ModalContent = ({ selectedItem }: IModalContentProps) => {
                       {selectedItem.collection.title}
                     </div>
                   )}
+                </div>
+              )}
+              {!!selectedItem.ref && (
+                <div>
+                  <span className="mb-1 block opacity-50">
+                    {t("ModalContent.ref")}
+                  </span>
+                  <p className="normal-case tracking-normal">
+                    {selectedItem.ref}
+                  </p>
                 </div>
               )}
               {!!selectedItem.year && (

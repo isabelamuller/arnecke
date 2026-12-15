@@ -189,7 +189,7 @@ const PageViewContent = ({
                 }
               >
                 <ImageCreditTooltip
-                  title={item.title}
+                  credit={item.credit}
                   className={styles.imageWrapper(borderedItems)}
                 >
                   {!!item.images?.[0]?.src && (

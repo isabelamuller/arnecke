@@ -6,6 +6,8 @@ export type TPageImageLayout =
 export interface IPageItem {
   eyebrow?: string;
   title?: string;
+  credit?: string;
+  ref?: string;
   images?: {
     src: string;
   }[];

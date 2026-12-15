@@ -7,11 +7,6 @@ export const menuItems = [
     href: "https://arnecke.lojavirtualnuvem.com.br/",
   },
   {
-    id: "circleNumbers",
-    translationKey: "circleNumbers",
-    href: "/circle-numbers",
-  },
-  {
     id: "contact",
     translationKey: "contact",
     href: "/contact",
