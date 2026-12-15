@@ -261,7 +261,7 @@ export const FOOTBALL_ITEMS: IPageItem[] = [
         src: "/images/football/the real fottball facotories iternational (Brazil).jpeg",
       },
     ],
-    credit: "the real fottball facotories iternational (Brazil)",
+    credit: "The Real Football Factories International (Brazil)",
   },
   {
     images: [

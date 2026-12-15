@@ -209,5 +209,6 @@ export const CONTEXT_ITEMS: IPageItem[] = [
         src: "/images/context/teste.PNG",
       },
     ],
+    credit: "Museo nacional Ferroviario (ARG). 1906",
   },
 ];

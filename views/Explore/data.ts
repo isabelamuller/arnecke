@@ -84,7 +84,10 @@ export const EXPLORE_ITEMS: IPageItem[] = [
     },
     images: [
       {
-        src: "/images/explore/bermuda.png",
+        src: "/images/explore/bermuda-front.png",
+      },
+      {
+        src: "/images/explore/bermuda-back.png",
       },
     ],
     description: `Bermuda estilo bombacha em tecido italiano 100% algodão, na cor cinza, com construção leve de 150 g/m2. Bolsos Arnecke com acabamento em favos. Duas pregas frontais por perna, posicionadas nas laterais interna e externa. Cós alto com elástico e passadores. Etiqueta em couro com logo Circle.`,
