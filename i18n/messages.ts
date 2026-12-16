@@ -27,6 +27,18 @@ export const messages = {
           description:
             "Camisa Social, pensada para uso fino e casual. Alusões as camisas de futebol em versões mangas longas, conectadas a uma peça essencial para o guarda roupa. Tecido na cor branca em algodão egípcio 400 fios.",
         },
+        "scarf-hood-experimental": {
+          title: "SCARF HOOD JACKET",
+          collectionTitle: "Circle Experimental",
+          description:
+            "Jaqueta estilo anorak em poliamida 100%, na cor preta, proveniente de deadstock de maisons francesas. Tecido de 215 g/m2. Mangas raglan, capuz com abertura frontal oval e ajuste em lenço. Fechamento por zíper protegido por pala com três botões. Quatro bolsos: dois embutidos no peito e dois aplicados com abas curvas. Recortes curvos na frente e nas costas. Logo Circle aplicado em zigue-zague na manga esquerda e no centro das costas. Barra com cordão e reguladores laterais. Pespontos duplos e em zigue-zague.",
+        },
+        "honey-comb-experimental": {
+          title: "HONEYCOMB SHORT",
+          collectionTitle: "Circle Experimental",
+          description:
+            "Bermuda estilo bombacha em tecido italiano 100% algodão, na cor cinza, com construção leve de 150 g/m2. Bolsos Arnecke com acabamento em favos. Duas pregas frontais por perna, posicionadas nas laterais interna e externa. Cós alto com elástico e passadores. Etiqueta em couro com logo Circle.",
+        },
       },
     },
     HamburguerMenu: {
@@ -55,6 +67,11 @@ export const messages = {
           description:
             "Uma investigação sobre números, função, tipografia e comportamento no futebol",
         },
+        "circle-experimental": {
+          title: "CIRCLE EXPERIMENTAL 26/2",
+          description:
+            "Uma pesquisa sobre a indumentária gaúcha, seus códigos culturais e a relação entre os valores do homem do campo e a cultura de arquibancada.",
+        },
       },
     },
     Football: {
@@ -69,6 +86,7 @@ export const messages = {
     ModalContent: {
       clickToZoom: "clique para dar zoom",
       collection: "Coleção",
+      ref: "Ref",
       year: "Ano",
     },
   },
@@ -100,6 +118,18 @@ export const messages = {
           description:
             "Dress shirt designed for both refined and casual wear. Inspired by long-sleeve football jerseys, it connects the language of sport with an essential wardrobe staple. In white 400-thread-count Egyptian cotton.",
         },
+        "scarf-hood-experimental": {
+          title: "SCARF HOOD JACKET",
+          collectionTitle: "Circle Experimental",
+          description:
+            "Anorak-style jacket made from 100% black polyamide, sourced from deadstock fabrics from French fashion houses. Fabric weight: 215 g/m2. Raglan sleeves, hood with an oval front opening and scarf adjustment. Front zip fastening concealed by a placket with three buttons. Four pockets: two welt pockets on the chest and two patch pockets with curved flaps. Curved panel detailing on the front and back. Circle logo applied in zigzag stitching on the left sleeve and centre back. Drawcord hem with side adjusters. Double and zigzag topstitching.",
+        },
+        "honey-comb-experimental": {
+          title: "HONEYCOMB SHORT",
+          collectionTitle: "Circle Experimental",
+          description:
+            "Bombacha-style shorts made from lightweight 100% Italian cotton fabric in grey, weighing 150 g/m2. Arnecke pockets finished with honeycomb smocking. Two front pleats on each leg, positioned along the inner and outer sides. High waistband with elastic and belt loops. Leather label featuring the Circle logo.",
+        },
       },
     },
     HamburguerMenu: {
@@ -128,6 +158,11 @@ export const messages = {
           description:
             "A study of numbers, function, typography and behaviour in football",
         },
+        "circle-experimental": {
+          title: "CIRCLE EXPERIMENTAL 26/2",
+          description:
+            "A study of gaucho dress, its cultural codes and the relationship between the values of rural men and football terrace culture. The text explores how identities are constructed, represented and marginalised.",
+        },
       },
     },
     Football: {
@@ -142,6 +177,7 @@ export const messages = {
     ModalContent: {
       clickToZoom: "click to zoom",
       collection: "Collection",
+      ref: "Ref",
       year: "Year",
     },
   },
@@ -172,6 +208,18 @@ export const messages = {
           description:
             "Camisa de vestir concebida para un uso elegante y casual. Inspirada en las camisetas de fútbol de manga larga, conecta el lenguaje deportivo con una pieza esencial del guardarropa. Confeccionada en algodón egipcio blanco de 400 hilos.",
         },
+        "scarf-hood-experimental": {
+          title: "SCARF HOOD JACKET",
+          collectionTitle: "Circle Experimental",
+          description:
+            "Chaqueta estilo anorak confeccionada en poliamida 100% de color negro, procedente de deadstock de maisons francesas. Tejido de 215 g/m2. Mangas raglán, capucha con abertura frontal ovalada y ajuste mediante pañuelo. Cierre con cremallera protegido por una tapeta con tres botones. Cuatro bolsillos: dos bolsillos de ojal en el pecho y dos bolsillos de parche con solapas curvas. Recortes curvos en el delantero y la espalda. Logo Circle aplicado con pespunte en zigzag en la manga izquierda y en el centro de la espalda. Bajo ajustable mediante cordón y reguladores laterales. Pespuntes dobles y en zigzag.",
+        },
+        "honey-comb-experimental": {
+          title: "HONEYCOMB SHORT",
+          collectionTitle: "Circle Experimental",
+          description:
+            "Bermuda estilo bombacha confeccionada en tejido italiano 100% algodón de color gris, con una construcción ligera de 150 g/m2. Bolsillos Arnecke con acabado de nido de abeja. Dos pliegues delanteros por pernera, situados en los laterales interior y exterior. Cintura alta con elástico y trabillas. Etiqueta de cuero con el logo Circle.",
+        },
       },
     },
     HamburguerMenu: {
@@ -200,6 +248,11 @@ export const messages = {
           description:
             "Una investigación sobre números, función, tipografía y comportamiento en el fútbol",
         },
+        "circle-experimental": {
+          title: "CIRCLE EXPERIMENTAL 26/2",
+          description:
+            "Una investigación sobre la indumentaria gaucha, sus códigos culturales y la relación entre los valores del hombre de campo y la cultura de grada. El texto explora cómo se construyen, representan y marginan las identidades.",
+        },
       },
     },
     Football: {
@@ -214,6 +267,7 @@ export const messages = {
     ModalContent: {
       clickToZoom: "clic para ampliar",
       collection: "Colección",
+      ref: "Ref",
       year: "Año",
     },
   },

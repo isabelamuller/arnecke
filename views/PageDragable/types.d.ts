@@ -3,6 +3,9 @@ import { IPageItem } from "../Page/types";
 export type TImage = {
   src: string;
   title: string;
+  credit?: string;
+  width?: number;
+  height?: number;
   slug?: string;
   item: IPageItem;
 };

@@ -56,8 +56,11 @@ export const ResearchSlugContent = ({ slug }: ResearchSlugContentProps) => {
 
       <Layout widthSize="article">
         <div className={styles.titleContent}>
+          {page.eyebrow && (
+            <span className={styles.eyebrow}>{page.eyebrow}</span>
+          )}
           <h1 className={styles.title}>{title}</h1>
-          <span>{description}</span>
+          <span className={styles.description}>{description}</span>
         </div>
 
         <article className={styles.article}>

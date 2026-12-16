@@ -83,9 +83,9 @@ export const loadLanguageDropdownStyles = () => ({
       transitionProperty("transition-all"),
       transitionDuration("duration-300"),
       transformOrigin("origin-top-right"),
-      "border-[#0200F7]" as any,
+      "border-black" as any,
       "bg-color-arnecke-white" as any,
-      "text-color-arnecke-blue" as any,
+      "text-color-arnecke-black" as any,
       "shadow-[0_8px_18px_rgba(0,0,0,0.12)]" as any,
       "ease-[cubic-bezier(0.16,1,0.3,1)]" as any,
       isOpen
@@ -116,16 +116,16 @@ export const loadLanguageDropdownStyles = () => ({
       transitionTimingFunction("ease-out"),
       "text-[8px]" as any,
       "tracking-[0.12em]" as any,
-      "hover:bg-color-arnecke-blue" as any,
+      "hover:bg-color-arnecke-black" as any,
       "hover:text-color-arnecke-white" as any,
       isSelected
         ? classnames(
-            "bg-color-arnecke-blue" as any,
+            "bg-color-arnecke-black" as any,
             "text-color-arnecke-white" as any,
           )
         : classnames(
             "bg-color-arnecke-white" as any,
-            "text-color-arnecke-blue" as any,
+            "text-color-arnecke-black" as any,
           ),
     ),
   flagDropdown: classnames(lineHeight("leading-none"), "text-[14px]" as any),

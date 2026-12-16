@@ -15,14 +15,15 @@ export default function RootLayout({
 }) {
   const pathname = usePathname();
 
-  const isBlueTheme = pathname === "/" || pathname === "/contact";
+  // const isBlueTheme =
+  //   pathname === "/" || pathname === "/contact" || pathname === "/teste";
+  const isRedTheme = pathname === "/heat-map";
   const isContact = pathname === "/contact-us";
-  const isComingSoon = pathname === "/coming-soon";
+  const isPreprod = pathname === "/password";
 
-  const theme = isBlueTheme ? "blue" : "white";
+  const theme = isRedTheme ? "red" : "white";
 
-  const shouldShowHeader = !isComingSoon;
-  const shouldShowFooter = !isContact && !isComingSoon;
+  const shouldShowFooter = !isContact && !isPreprod;
 
   return (
     <html
@@ -30,14 +31,10 @@ export default function RootLayout({
       className={`${helvetica.variable} ${systemia.variable} ${denton.variable}`}
     >
       <body
-        className={`${helvetica.className} ${
-          isBlueTheme
-            ? "bg-color-arnecke-blue text-color-arnecke-white"
-            : "bg-color-arnecke-white text-color-arnecke-blue"
-        } min-h-[calc(100vh-49px)] overflow-x-hidden antialiased`}
+        className={`${helvetica.className} ${"bg-color-arnecke-white text-color-arnecke-black"} min-h-[calc(100vh-49px)] overflow-x-hidden antialiased`}
       >
         <PageTitleProvider>
-          {shouldShowHeader && <Header theme={theme} />}
+          <Header theme={theme} />
           <main
             id="page-content"
             className="transition-transform duration-500 ease-[cubic-bezier(0.77,0,0.18,1)] will-change-transform"

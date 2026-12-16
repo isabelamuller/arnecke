@@ -10,6 +10,7 @@ import { Modal } from "@/components/Modal";
 import { ModalContent } from "@/components/Modal/ModalContent";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { PageTitleSetter } from "@/components/PageTitleProvider";
+import { ImageCreditTooltip } from "./ImageCreditTooltip";
 
 export const PageView = (props: IPageProps) => {
   return (
@@ -187,7 +188,10 @@ const PageViewContent = ({
                   handleItemClick(item, index, shouldShowHoverImage)
                 }
               >
-                <div className={styles.imageWrapper(borderedItems)}>
+                <ImageCreditTooltip
+                  credit={item.credit}
+                  className={styles.imageWrapper(borderedItems)}
+                >
                   {!!item.images?.[0]?.src && (
                     <>
                       <img
@@ -215,7 +219,7 @@ const PageViewContent = ({
                       <span>{hoverLabel}</span>
                     </div>
                   )}
-                </div>
+                </ImageCreditTooltip>
               </div>
             );
           })}

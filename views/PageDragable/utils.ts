@@ -14,6 +14,9 @@ export function getImages(items: IPageItem[]): TImage[] {
         .map((image) => ({
           src: image.src,
           title: item.title ?? "",
+          credit: item.credit,
+          width: image.width,
+          height: image.height,
           item,
         })) ?? [],
   );

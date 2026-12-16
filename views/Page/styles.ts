@@ -55,7 +55,7 @@ export const loadPageStyles = (
         : undefined,
       borderedItems ? ("border-1" as any) : undefined,
       borderedItems ? ("border-transparent" as any) : undefined,
-      borderedItems ? ("hover:border-[#0200F7]" as any) : undefined,
+      borderedItems ? ("hover:border-black" as any) : undefined,
     ),
   image: (hasHoverImage: boolean) =>
     classnames(

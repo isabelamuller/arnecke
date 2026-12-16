@@ -4,176 +4,263 @@ export const CONTEXT_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/context/amy 2.png",
+        src: "/images/context/Archivo General de la Nacion (ARG). 1920.jpg",
+        width: 1107,
+        height: 1400,
       },
     ],
+    credit: "Archivo General de la Nación (ARG). 1920",
   },
   {
     images: [
       {
-        src: "/images/context/skola 3.png",
+        src: "/images/context/Arquivo Francisco Ayerza (1891).webp",
+        width: 736,
+        height: 519,
       },
     ],
+    credit: "Arquivo Francisco Ayerza (1891)",
   },
   {
     images: [
       {
-        src: "/images/context/try.PNG",
+        src: "/images/context/Arquivo Francisco Ayerza (1895)(1).webp",
+        width: 540,
+        height: 697,
       },
     ],
+    credit: "Arquivo Francisco Ayerza (1895)",
   },
   {
     images: [
       {
-        src: "/images/context/C1PNG.png",
+        src: "/images/context/Arquivo Francisco Ayerza (1895).png",
+        width: 540,
+        height: 672,
       },
     ],
+    credit: "Arquivo Francisco Ayerza (1895)",
   },
   {
     images: [
       {
-        src: "/images/context/C2.png",
+        src: "/images/context/Artur Schwantes Koch. 2026 @artschwtss(1).webp",
+        width: 1089,
+        height: 1600,
       },
     ],
+    credit: "Artur Schwantes Koch. 2026 @artschwtss",
   },
   {
     images: [
       {
-        src: "/images/context/C3.png",
+        src: "/images/context/Artur Schwantes Koch. 2026 @artschwtss.webp",
+        width: 1600,
+        height: 1075,
       },
     ],
+    credit: "Artur Schwantes Koch. 2026 @artschwtss",
   },
   {
     images: [
       {
-        src: "/images/context/C4.png",
+        src: "/images/context/Coleccion MJhDZ, 1930.(@archivovisualargentino).webp",
+        width: 1170,
+        height: 941,
       },
     ],
+    credit: "Colección MJhDZ, 1930.(@archivovisualargentino)",
   },
   {
     images: [
       {
-        src: "/images/context/C5.png",
+        src: "/images/context/Fonte_ Archivo Museo Mitre.webp",
+        width: 971,
+        height: 1308,
       },
     ],
+    credit: "Archivo Museo Mitre",
   },
   {
     images: [
       {
-        src: "/images/context/C6.png",
+        src: "/images/context/Fonte_ Coleccion Fila Ayerza @archivovisualargentino.webp",
+        width: 1170,
+        height: 1064,
       },
     ],
+    credit: "Colección familia Ayerza. 1885. @archivovisualargentino",
   },
   {
     images: [
       {
-        src: "/images/context/C8.jpeg",
+        src: "/images/context/Fonte_ Coleccion familia Ayerza. 1885. @archivovisualargentino.webp",
+        width: 1170,
+        height: 1380,
       },
     ],
+    credit: "Colección familia Ayerza. 1885. @archivovisualargentino",
   },
   {
     images: [
       {
-        src: "/images/context/C9.JPG",
+        src: "/images/context/Fonte_ Jose Carlos Depetris y Pedro Vigne. Rosotros de la tierra. Iconografia indigena de La pampa, 1870-1950..webp",
+        width: 1170,
+        height: 1485,
       },
     ],
+    credit:
+      "José Carlos Depetris y Pedro Vigne. Rosotros de la tierra. Iconografia indigena de La pampa, 1870-1950.",
   },
   {
     images: [
       {
-        src: "/images/context/C12.PNG",
+        src: "/images/context/Fonte_ Museo nacional Ferroviario (ARG). 1906.webp",
+        width: 1170,
+        height: 1133,
       },
     ],
+    credit: "Museo nacional Ferroviario (ARG). 1906",
   },
   {
     images: [
       {
-        src: "/images/context/C13.png",
+        src: "/images/context/Foto_ Samuel Boote, 1880.webp",
+        width: 1170,
+        height: 845,
       },
     ],
+    credit: "Samuel Boote, 1880",
   },
   {
     images: [
       {
-        src: "/images/context/C14.jpg",
+        src: "/images/context/Foto_ Tadeu Vilani @tadeuvilani.webp",
+        width: 1170,
+        height: 769,
       },
     ],
+    credit: "Tadeu Vilani @tadeuvilani",
   },
   {
     images: [
       {
-        src: "/images/context/C16.PNG",
+        src: "/images/context/Guto Oliveira (@gutophoto).webp",
+        width: 757,
+        height: 508,
       },
     ],
+    credit: "Guto Oliveira (@gutophoto)",
   },
   {
     images: [
       {
-        src: "/images/context/C17.png",
+        src: "/images/context/Lorenzo Beust. 2023 @lorenzobeust(1).png",
+        width: 900,
+        height: 1350,
       },
     ],
+    credit: "Lorenzo Beust. 2023 @lorenzobeust",
   },
   {
     images: [
       {
-        src: "/images/context/C18.png",
+        src: "/images/context/Lorenzo Beust. 2023 @lorenzobeust(2).webp",
+        width: 1500,
+        height: 1000,
       },
     ],
+    credit: "Lorenzo Beust. 2023 @lorenzobeust",
   },
   {
     images: [
       {
-        src: "/images/context/C19.png",
+        src: "/images/context/Lorenzo Beust. 2023 @lorenzobeust.webp",
+        width: 600,
+        height: 900,
       },
     ],
+    credit: "Lorenzo Beust. 2023 @lorenzobeust",
   },
   {
     images: [
       {
-        src: "/images/context/C20.jpg",
+        src: "/images/context/Luis Fabini (@luisfabini)(1).jpg",
+        width: 1179,
+        height: 772,
       },
     ],
+    credit: "Luis Fabini (@luisfabini)",
   },
   {
     images: [
       {
-        src: "/images/context/C21.jpg",
+        src: "/images/context/Luis Fabini (@luisfabini).jpg",
+        width: 1163,
+        height: 784,
       },
     ],
+    credit: "Luis Fabini (@luisfabini)",
   },
   {
     images: [
       {
-        src: "/images/context/C22.png",
+        src: "/images/context/Mapa del Estuario del Rio de la Plata y sus afluentes navegables (1920).webp",
+        width: 842,
+        height: 1600,
       },
     ],
+    credit:
+      "Mapa del Estuario del Río de la Plata y sus afluentes navegables (1920)",
   },
   {
     images: [
       {
-        src: "/images/context/C24.jpeg",
+        src: "/images/context/Tadeu Vilani 2025 @tadeuvilani(1).PNG",
+        width: 1170,
+        height: 773,
       },
     ],
+    credit: "Tadeu Vilani 2025 @tadeuvilani",
   },
   {
     images: [
       {
-        src: "/images/context/C25.png",
+        src: "/images/context/Tadeu Vilani 2025 @tadeuvilani.webp",
+        width: 1170,
+        height: 768,
       },
     ],
+    credit: "Tadeu Vilani 2025 @tadeuvilani",
   },
   {
     images: [
       {
-        src: "/images/context/C10.png",
+        src: "/images/context/Tadeu Vilani @tadeuvilani.jpg",
+        width: 1170,
+        height: 769,
       },
     ],
+    credit: "Tadeu Vilani @tadeuvilani",
   },
   {
     images: [
       {
-        src: "/images/context/C11.png",
+        src: "/images/context/odrigo Carmuega. 2023. (@rodrigocarmuega).jpg",
+        width: 736,
+        height: 985,
       },
     ],
+    credit: "Rodrigo Carmuega. 2023. (@rodrigocarmuega)",
+  },
+  {
+    images: [
+      {
+        src: "/images/context/teste.webp",
+        width: 1170,
+        height: 903,
+      },
+    ],
+    credit: "Museo nacional Ferroviario (ARG). 1906",
   },
 ];

@@ -116,8 +116,7 @@ export const loadResearchStyles = () => ({
   ),
   bottomContent: classnames(
     display("flex"),
-    alignItems("items-center"),
-    justifyContent("justify-between"),
+    margin("ml-auto"),
     fontWeight("font-semibold"),
     textTransform("uppercase"),
     "font-helvetica" as any,
@@ -131,11 +130,6 @@ export const loadResearchStyles = () => ({
     gap("gap-1"),
   ),
   arrow: classnames(
-    translate(
-      "translate-x-0",
-      "md:translate-x-4",
-      "md:group-hover:translate-x-0" as any,
-    ),
     opacity("opacity-100", "md:opacity-0", "md:group-hover:opacity-100" as any),
     transitionDuration("duration-300"),
     transitionProperty("transition-all"),

@@ -44,7 +44,6 @@ export const ResearchView = () => {
                     </p>
                   </div>
                   <div className={styles.bottomContent}>
-                    <span>{String(index + 1).padStart(2, "0")}</span>
                     <div className={styles.research}>
                       <span>{t("Research.readLabel")}</span>
                       <span className={styles.arrow}>→</span>

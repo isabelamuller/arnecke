@@ -63,7 +63,7 @@ export const loadContactCardStyles = () => ({
     alignItems("items-center"),
     justifyContent("justify-center"),
     overflow("overflow-hidden"),
-    "bg-color-arnecke-white" as any,
+    "bg-[#f5dd81]" as any,
     "text-color-arnecke-black" as any,
   ),
   frontWrapper: classnames(
@@ -91,6 +91,7 @@ export const loadContactCardStyles = () => ({
   ),
   firstTextCopy: classnames(
     textTransform("uppercase"),
+    fontWeight("font-semibold"),
     lineHeight("leading-none"),
     "text-color-arnecke-black" as any,
     "text-[clamp(15px,4.8vw,30px)]" as any,
@@ -124,7 +125,7 @@ export const loadContactCardStyles = () => ({
     flexDirection("flex-col"),
     height("h-full"),
     justifyContent("justify-between"),
-    fontWeight("font-light"),
+    fontWeight("font-medium"),
     "font-helvetica" as any,
   ),
   links: classnames(
@@ -169,5 +170,6 @@ export const loadContactCardStyles = () => ({
     "font-systemia" as any,
     "text-[8px]" as any,
     "tracking-[0.22em]" as any,
+    "text-color-arnecke-black" as any,
   ),
 });

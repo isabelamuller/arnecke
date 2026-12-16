@@ -4,197 +4,294 @@ export const FOOTBALL_ITEMS: IPageItem[] = [
   {
     images: [
       {
-        src: "/images/football/capa-livro-eduardo.png",
+        src: "/images/football/Eduardo Rodrigues @eduardorodrigues.jpg.PNG",
+      },
+    ],
+    credit: "Eduardo Rodrigues @eduardorodrigues.jpg",
+  },
+  {
+    images: [
+      {
+        src: "/images/football/Eduardo Rodrigues @eduardorodrigues.jpg2.PNG",
+      },
+    ],
+    credit: "Eduardo Rodrigues @eduardorodrigues.jpg",
+  },
+  {
+    images: [
+      {
+        src: "/images/football/fut 10.png",
       },
     ],
   },
   {
     images: [
       {
-        src: "/images/research/pesquisa-1/real-madrid-numbers.png",
+        src: "/images/football/fut 11.jpg",
       },
     ],
   },
   {
     images: [
       {
-        src: "/images/football/flags.png",
+        src: "/images/football/fut 13.jpg",
       },
     ],
   },
   {
     images: [
       {
-        src: "/images/research/pesquisa-1/8.jpg",
+        src: "/images/football/fut 15.jpg",
       },
     ],
   },
   {
     images: [
       {
-        src: "/images/football/brasil png.png",
+        src: "/images/football/fut 16 copy.jpg",
       },
     ],
   },
   {
     images: [
       {
-        src: "/images/football/FUT 11.JPEG",
+        src: "/images/football/fut 17.jpg",
       },
     ],
   },
   {
     images: [
       {
-        src: "/images/football/FUT 16.jpg",
+        src: "/images/football/fut 20.jpg",
       },
     ],
   },
   {
     images: [
       {
-        src: "/images/football/FUT 24.png",
+        src: "/images/football/fut 21.jpg",
       },
     ],
   },
   {
     images: [
       {
-        src: "/images/football/FUT1.png",
+        src: "/images/football/fut 4.jpg",
       },
     ],
   },
   {
     images: [
       {
-        src: "/images/football/FUT2.png",
+        src: "/images/football/fut 7.jpg",
       },
     ],
   },
   {
     images: [
       {
-        src: "/images/football/FUT3.png",
+        src: "/images/football/fut 8.jpeg",
       },
     ],
   },
   {
     images: [
       {
-        src: "/images/football/FUT4.png",
+        src: "/images/football/fut1.jpg",
       },
     ],
   },
   {
     images: [
       {
-        src: "/images/football/FUT5.png",
+        src: "/images/football/fut2 copy.png",
       },
     ],
   },
   {
     images: [
       {
-        src: "/images/football/FUT8.png",
+        src: "/images/football/fut3.jpg",
       },
     ],
   },
   {
     images: [
       {
-        src: "/images/football/FUT9.png",
+        src: "/images/football/fut5 copy.png",
       },
     ],
   },
   {
     images: [
       {
-        src: "/images/football/FUT12.png",
+        src: "/images/football/fut6.jpg",
       },
     ],
   },
   {
     images: [
       {
-        src: "/images/football/FUT13.png",
+        src: "/images/football/fut9.jpeg",
       },
     ],
   },
   {
     images: [
       {
-        src: "/images/football/FUT14.png",
+        src: "/images/football/Gonzalo Useta (@gonzak).PNG",
+      },
+    ],
+    credit: "Gonzalo Useta (@gonzak)",
+  },
+  {
+    images: [
+      {
+        src: "/images/football/Gonzalo Useta (@gonzak)2.PNG",
+      },
+    ],
+    credit: "Gonzalo Useta (@gonzak)",
+  },
+  {
+    images: [
+      {
+        src: "/images/football/Ines Lucia Vergonttini @racinganalogico.PNG",
+      },
+    ],
+    credit: "Inés Lucía Vergonttini @racinganalogico",
+  },
+  {
+    images: [
+      {
+        src: "/images/football/Lucas Oliveira @olivl.lucas.jpg",
+      },
+    ],
+    credit: "Lucas Oliveira @olivl.lucas",
+  },
+  {
+    images: [
+      {
+        src: "/images/football/Marcos Brindicci (agencia Reuters).png",
+      },
+    ],
+    credit: "Marcos Brindicci (agencia Reuters)",
+  },
+  {
+    images: [
+      {
+        src: "/images/football/Pablo @pablo.lfrt 2.png",
+      },
+    ],
+    credit: "Pablo @pablo.lfrt",
+  },
+  {
+    images: [
+      {
+        src: "/images/football/Pablo @pablo.lfrt 4.png",
+      },
+    ],
+    credit: "Pablo @pablo.lfrt",
+  },
+  {
+    images: [
+      {
+        src: "/images/football/Pablo @pablo.lfrt 5.png",
+      },
+    ],
+    credit: "Pablo @pablo.lfrt",
+  },
+  {
+    images: [
+      {
+        src: "/images/football/Pablo @pablo.lfrt 6.png",
+      },
+    ],
+    credit: "Pablo @pablo.lfrt",
+  },
+  {
+    images: [
+      {
+        src: "/images/football/Pablo @pablo.lfrt 7.png",
+      },
+    ],
+    credit: "Pablo @pablo.lfrt",
+  },
+  {
+    images: [
+      {
+        src: "/images/football/Pablo @pablo.lfrt.png",
+      },
+    ],
+    credit: "Pablo @pablo.lfrt",
+  },
+  {
+    images: [
+      {
+        src: "/images/football/Rodrigo Ziebell @rodrigoziebell 2.PNG",
+      },
+    ],
+    credit: "Rodrigo Ziebell @rodrigoziebell",
+  },
+  {
+    images: [
+      {
+        src: "/images/football/Rodrigo Ziebell @rodrigoziebell.PNG",
+      },
+    ],
+    credit: "Rodrigo Ziebell @rodrigoziebell",
+  },
+  {
+    images: [
+      {
+        src: "/images/football/rosariocentral.com.jpg",
       },
     ],
   },
   {
     images: [
       {
-        src: "/images/football/FUT15.png",
+        src: "/images/football/Santi Valles. @santivalles.ph.jpg",
+      },
+    ],
+    credit: "Santi Valles. @santivalles.ph",
+  },
+  {
+    images: [
+      {
+        src: "/images/football/the real fottball facotories iternational (Brazil).jpeg",
+      },
+    ],
+    credit: "The Real Football Factories International (Brazil)",
+  },
+  {
+    images: [
+      {
+        src: "/images/football/trapo-bandera-mafia-azul-grana-deportivo-quito-11-150907-la-vida-tiene-cosas-malas-pero-ninguna-es-peor-que-la-traicion-barrabrava-net.jpg",
       },
     ],
   },
   {
     images: [
       {
-        src: "/images/football/FUT17.png",
+        src: "/images/football/Yuri Laurindo @Yurilaurindofoto 2.PNG",
       },
     ],
+    credit: "Yuri Laurindo @Yurilaurindofoto",
   },
   {
     images: [
       {
-        src: "/images/football/FUT18.PNG",
+        src: "/images/football/Yuri Laurindo @Yurilaurindofoto 3.PNG",
       },
     ],
+    credit: "Yuri Laurindo @Yurilaurindofoto",
   },
   {
     images: [
       {
-        src: "/images/football/FUT20.png",
+        src: "/images/football/Yuri Laurindo @Yurilaurindofoto.jpg",
       },
     ],
-  },
-  {
-    images: [
-      {
-        src: "/images/football/FUT21.png",
-      },
-    ],
-  },
-  {
-    images: [
-      {
-        src: "/images/football/FUT22.png",
-      },
-    ],
-  },
-  {
-    images: [
-      {
-        src: "/images/football/FUT23.png",
-      },
-    ],
-  },
-  {
-    images: [
-      {
-        src: "/images/football/FUT25.jpg",
-      },
-    ],
-  },
-  {
-    images: [
-      {
-        src: "/images/football/FUT26.png",
-      },
-    ],
-  },
-  {
-    images: [
-      {
-        src: "/images/football/yamal png.png",
-      },
-    ],
+    credit: "Yuri Laurindo @Yurilaurindofoto",
   },
 ];

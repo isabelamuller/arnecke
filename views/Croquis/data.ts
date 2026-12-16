@@ -11,4 +11,14 @@ export const CROQUIS_ITEMS: IPageItem[] = [
       },
     ],
   },
+  {
+    images: [
+      {
+        src: "/images/croquis/croqui-2-sem.PNG",
+      },
+      {
+        src: "/images/croquis/croqui-2-com.PNG",
+      },
+    ],
+  },
 ];
