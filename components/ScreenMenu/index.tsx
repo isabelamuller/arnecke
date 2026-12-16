@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { IoCloseOutline } from "react-icons/io5";
 
 import { useTickSound } from "@/utils/useSound";
@@ -16,12 +17,14 @@ export const ScreenMenu = ({ onClose }: IScreenMenuProps) => {
   return (
     <div className={styles.wrapper}>
       <div className="absolute left-1/2 top-4 -translate-x-1/2">
-        <Image
-          src="/images/logo-preto.png"
-          alt="Arnecke logo"
-          width={86}
-          height={40}
-        />
+        <Link href="/" onClick={onClose}>
+          <Image
+            src="/images/logo-preto.png"
+            alt="Arnecke logo"
+            width={86}
+            height={40}
+          />
+        </Link>
       </div>
       <button type="button" className={styles.closeButton} onClick={onClose}>
         <IoCloseOutline size={30} color="black" />
