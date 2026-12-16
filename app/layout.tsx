@@ -6,6 +6,7 @@ import { Footer } from "@/components/Footer";
 import { denton, helvetica, systemia } from "./fonts";
 import { usePathname } from "next/navigation";
 import { PageTitleProvider } from "@/components/PageTitleProvider";
+import { Analytics } from "@vercel/analytics/next";
 
 export default function RootLayout({
   children,
@@ -45,6 +46,7 @@ export default function RootLayout({
           </main>
           {shouldShowFooter && <Footer theme={theme} />}
         </PageTitleProvider>
+        <Analytics />
       </body>
     </html>
   );
