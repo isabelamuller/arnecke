@@ -17,7 +17,7 @@ export const RESEARCH_ARTICLES: IResearchArticle[] = [
   {
     slug: "circle-experimental",
     title: "CIRCLE EXPERIMENTAL 26/2",
-    eyebrow: "DELICUENTE: Bravo – Borracho – Copero",
+    eyebrow: "DELINCUENTE: Bravo – Borracho – Copero",
     description:
       "Uma pesquisa sobre a indumentária gaúcha, seus códigos culturais e a relação entre os valores do homem do campo e a cultura de arquibancada. O texto explora como identidades são construídas, representadas e marginalizadas.",
     year: "2026",
